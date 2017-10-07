@@ -1,5 +1,4 @@
-## Nuevo caso de uso
-
+## Diagrama de flujo
 ![caso_de_uso](https://user-images.githubusercontent.com/12718583/31305035-69f83488-ab06-11e7-977f-781bab459284.jpg)
 
 ### Multijugador Lan
